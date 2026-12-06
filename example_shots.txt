@@ -1,0 +1,7 @@
+# Girl chasing a bus in the rain - shot list
+S01 | 5s | Wide | Night street, heavy rain, a bus pulls away from the stop | lonely
+S02 | 5s | Medium | The girl sees the bus leaving and starts to run | panic
+S03 | 5s | Close-up | Wet shoes splashing through puddles | desperate
+S04 | 5s | Tracking | She runs alongside the bus, waving | hopeful
+S05 | 5s | Close-up | The driver notices her in the mirror | surprise
+S06 | 5s | Wide | The bus stops, door opens, warm light spills out | relief
